@@ -1,0 +1,11 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: MessageSender
+
+service:
+  receiver:
+#    url: http://localhost:8081/api/receive
+    url: ${SERVICE_RECEIVER_URL:http://localhost:8081/api/receive}

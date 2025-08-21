@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: message-sender-config
+data:
+#  service.receiver.url: "http://message-receiver-service:80/api/receive"
+  service.receiver.url: "http://message-receiver-service.default.svc.cluster.local:80/api/receive"
+#  logging.level.com.ivoligo: "DEBUG"
+  server.port: "8080"
